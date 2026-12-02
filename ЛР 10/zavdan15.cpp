@@ -19,7 +19,7 @@ int main() {
 
     for (int i = 0; i < m; i++) {
         for (int j = 0; j < n; j++) {
-            cout << setw(5) << arr[i][j];
+            cout << setw(4) << arr[i][j];
         }
         cout << endl;
     }
